@@ -15,3 +15,4 @@ C:\Users\Yann\source\repos\AtividadesLoop\AtividadesLoop\obj\Debug\AtividadesLoo
 C:\Users\Yann\source\repos\AtividadesLoop\AtividadesLoop\obj\Debug\AtividadesLoop.Ex2DoWhile.resources
 C:\Users\Yann\source\repos\AtividadesLoop\AtividadesLoop\obj\Debug\AtividadesLoop.Ex2For.resources
 C:\Users\Yann\source\repos\AtividadesLoop\AtividadesLoop\obj\Debug\AtividadesLoop.Ex2While.resources
+C:\Users\Yann\source\repos\AtividadesLoop\AtividadesLoop\obj\Debug\AtividadesLoop.Ex3.resources

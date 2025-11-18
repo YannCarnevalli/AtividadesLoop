@@ -63,5 +63,17 @@ namespace AtividadesLoop
             this.Hide();
             ex2for.Show();
         }
+
+        private void ex3ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void exercicio3ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            Ex3 ex3while = new Ex3();
+            this.Hide();
+            ex3while.Show();
+        }
     }
 }

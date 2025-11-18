@@ -82,9 +82,9 @@
             // txtdig
             // 
             this.txtdig.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F);
-            this.txtdig.Location = new System.Drawing.Point(480, 114);
+            this.txtdig.Location = new System.Drawing.Point(469, 114);
             this.txtdig.Name = "txtdig";
-            this.txtdig.Size = new System.Drawing.Size(143, 32);
+            this.txtdig.Size = new System.Drawing.Size(276, 32);
             this.txtdig.TabIndex = 17;
             // 
             // lbltab

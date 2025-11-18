@@ -73,6 +73,7 @@
             // 
             // txtf
             // 
+            this.txtf.Enabled = false;
             this.txtf.Font = new System.Drawing.Font("Microsoft Sans Serif", 15F);
             this.txtf.Location = new System.Drawing.Point(631, 144);
             this.txtf.Margin = new System.Windows.Forms.Padding(6, 8, 6, 8);

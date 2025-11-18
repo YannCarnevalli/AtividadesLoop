@@ -31,19 +31,17 @@
             this.components = new System.ComponentModel.Container();
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
             this.whileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.doWhileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.forToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.ex1ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.ex2ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.ex3ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.doWhileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.ex1ToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             this.ex2ToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.ex3ToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
+            this.forToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.ex1ToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
             this.ex2ToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
-            this.ex3ToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.btnsair = new System.Windows.Forms.Button();
+            this.exercicio3ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.menuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -52,7 +50,8 @@
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.whileToolStripMenuItem,
             this.doWhileToolStripMenuItem,
-            this.forToolStripMenuItem});
+            this.forToolStripMenuItem,
+            this.exercicio3ToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Size = new System.Drawing.Size(800, 24);
@@ -63,31 +62,10 @@
             // 
             this.whileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.ex1ToolStripMenuItem,
-            this.ex2ToolStripMenuItem,
-            this.ex3ToolStripMenuItem});
+            this.ex2ToolStripMenuItem});
             this.whileToolStripMenuItem.Name = "whileToolStripMenuItem";
             this.whileToolStripMenuItem.Size = new System.Drawing.Size(49, 20);
             this.whileToolStripMenuItem.Text = "While";
-            // 
-            // doWhileToolStripMenuItem
-            // 
-            this.doWhileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ex1ToolStripMenuItem1,
-            this.ex2ToolStripMenuItem1,
-            this.ex3ToolStripMenuItem1});
-            this.doWhileToolStripMenuItem.Name = "doWhileToolStripMenuItem";
-            this.doWhileToolStripMenuItem.Size = new System.Drawing.Size(67, 20);
-            this.doWhileToolStripMenuItem.Text = "Do While";
-            // 
-            // forToolStripMenuItem
-            // 
-            this.forToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ex1ToolStripMenuItem2,
-            this.ex2ToolStripMenuItem2,
-            this.ex3ToolStripMenuItem2});
-            this.forToolStripMenuItem.Name = "forToolStripMenuItem";
-            this.forToolStripMenuItem.Size = new System.Drawing.Size(36, 20);
-            this.forToolStripMenuItem.Text = "For";
             // 
             // ex1ToolStripMenuItem
             // 
@@ -103,11 +81,14 @@
             this.ex2ToolStripMenuItem.Text = "Ex2";
             this.ex2ToolStripMenuItem.Click += new System.EventHandler(this.ex2ToolStripMenuItem_Click);
             // 
-            // ex3ToolStripMenuItem
+            // doWhileToolStripMenuItem
             // 
-            this.ex3ToolStripMenuItem.Name = "ex3ToolStripMenuItem";
-            this.ex3ToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
-            this.ex3ToolStripMenuItem.Text = "Ex3";
+            this.doWhileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.ex1ToolStripMenuItem1,
+            this.ex2ToolStripMenuItem1});
+            this.doWhileToolStripMenuItem.Name = "doWhileToolStripMenuItem";
+            this.doWhileToolStripMenuItem.Size = new System.Drawing.Size(67, 20);
+            this.doWhileToolStripMenuItem.Text = "Do While";
             // 
             // ex1ToolStripMenuItem1
             // 
@@ -123,11 +104,14 @@
             this.ex2ToolStripMenuItem1.Text = "Ex2";
             this.ex2ToolStripMenuItem1.Click += new System.EventHandler(this.ex2ToolStripMenuItem1_Click);
             // 
-            // ex3ToolStripMenuItem1
+            // forToolStripMenuItem
             // 
-            this.ex3ToolStripMenuItem1.Name = "ex3ToolStripMenuItem1";
-            this.ex3ToolStripMenuItem1.Size = new System.Drawing.Size(180, 22);
-            this.ex3ToolStripMenuItem1.Text = "Ex3";
+            this.forToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.ex1ToolStripMenuItem2,
+            this.ex2ToolStripMenuItem2});
+            this.forToolStripMenuItem.Name = "forToolStripMenuItem";
+            this.forToolStripMenuItem.Size = new System.Drawing.Size(36, 20);
+            this.forToolStripMenuItem.Text = "For";
             // 
             // ex1ToolStripMenuItem2
             // 
@@ -143,12 +127,6 @@
             this.ex2ToolStripMenuItem2.Text = "Ex2";
             this.ex2ToolStripMenuItem2.Click += new System.EventHandler(this.ex2ToolStripMenuItem2_Click);
             // 
-            // ex3ToolStripMenuItem2
-            // 
-            this.ex3ToolStripMenuItem2.Name = "ex3ToolStripMenuItem2";
-            this.ex3ToolStripMenuItem2.Size = new System.Drawing.Size(180, 22);
-            this.ex3ToolStripMenuItem2.Text = "Ex3";
-            // 
             // contextMenuStrip1
             // 
             this.contextMenuStrip1.Name = "contextMenuStrip1";
@@ -163,6 +141,13 @@
             this.btnsair.Text = "Sair";
             this.btnsair.UseVisualStyleBackColor = true;
             this.btnsair.Click += new System.EventHandler(this.btnsair_Click);
+            // 
+            // exercicio3ToolStripMenuItem
+            // 
+            this.exercicio3ToolStripMenuItem.Name = "exercicio3ToolStripMenuItem";
+            this.exercicio3ToolStripMenuItem.Size = new System.Drawing.Size(74, 20);
+            this.exercicio3ToolStripMenuItem.Text = "Exercicio 3";
+            this.exercicio3ToolStripMenuItem.Click += new System.EventHandler(this.exercicio3ToolStripMenuItem_Click);
             // 
             // frmmenu
             // 
@@ -187,17 +172,15 @@
         private System.Windows.Forms.ToolStripMenuItem whileToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem ex1ToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem ex2ToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem ex3ToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem doWhileToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem ex1ToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem ex2ToolStripMenuItem1;
-        private System.Windows.Forms.ToolStripMenuItem ex3ToolStripMenuItem1;
         private System.Windows.Forms.ToolStripMenuItem forToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem ex1ToolStripMenuItem2;
         private System.Windows.Forms.ToolStripMenuItem ex2ToolStripMenuItem2;
-        private System.Windows.Forms.ToolStripMenuItem ex3ToolStripMenuItem2;
         private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
         private System.Windows.Forms.Button btnsair;
+        private System.Windows.Forms.ToolStripMenuItem exercicio3ToolStripMenuItem;
     }
 }
 

@@ -82,6 +82,12 @@
     <Compile Include="Ex2While.Designer.cs">
       <DependentUpon>Ex2While.cs</DependentUpon>
     </Compile>
+    <Compile Include="Ex3While.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Ex3While.Designer.cs">
+      <DependentUpon>Ex3While.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -107,6 +113,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Ex2While.resx">
       <DependentUpon>Ex2While.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Ex3While.resx">
+      <DependentUpon>Ex3While.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Form1.resx">
       <DependentUpon>Form1.cs</DependentUpon>

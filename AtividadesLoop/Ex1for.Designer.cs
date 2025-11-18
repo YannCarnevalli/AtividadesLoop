@@ -74,17 +74,17 @@
             // 
             this.txttab.Enabled = false;
             this.txttab.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txttab.Location = new System.Drawing.Point(374, 196);
+            this.txttab.Location = new System.Drawing.Point(309, 196);
             this.txttab.Name = "txttab";
-            this.txttab.Size = new System.Drawing.Size(197, 26);
+            this.txttab.Size = new System.Drawing.Size(354, 26);
             this.txttab.TabIndex = 25;
             // 
             // txtdig
             // 
             this.txtdig.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.txtdig.Location = new System.Drawing.Point(503, 119);
+            this.txtdig.Location = new System.Drawing.Point(451, 119);
             this.txtdig.Name = "txtdig";
-            this.txtdig.Size = new System.Drawing.Size(143, 26);
+            this.txtdig.Size = new System.Drawing.Size(310, 26);
             this.txtdig.TabIndex = 24;
             // 
             // lbltab

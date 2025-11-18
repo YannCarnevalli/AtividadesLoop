@@ -3,12 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|c:\\users\\yann\\source\\repos\\atividadesloop\\atividadesloop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|c:\\users\\yann\\source\\repos\\atividadesloop\\atividadesloop\\ex2for.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|solutionrelative:atividadesloop\\ex2for.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|c:\\users\\yann\\source\\repos\\atividadesloop\\atividadesloop\\ex1dowhile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|solutionrelative:atividadesloop\\ex1dowhile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|c:\\users\\yann\\source\\repos\\atividadesloop\\atividadesloop\\ex1while.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|solutionrelative:atividadesloop\\ex1while.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|c:\\users\\yann\\source\\repos\\atividadesloop\\atividadesloop\\ex1for.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|solutionrelative:atividadesloop\\ex1for.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|c:\\users\\yann\\source\\repos\\atividadesloop\\atividadesloop\\ex1while.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|solutionrelative:atividadesloop\\ex1while.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|c:\\users\\yann\\source\\repos\\atividadesloop\\atividadesloop\\ex2while.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|solutionrelative:atividadesloop\\ex2while.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\atividadesloop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|solutionrelative:atividadesloop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|c:\\users\\yann\\source\\repos\\atividadesloop\\atividadesloop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|solutionrelative:atividadesloop\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|c:\\users\\yann\\source\\repos\\atividadesloop\\atividadesloop\\ex3while.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|solutionrelative:atividadesloop\\ex3while.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\atividadesloop\\ex3while.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{261992A1-D6C4-406F-BCD4-579FADDAAE6F}|AtividadesLoop\\AtividadesLoop.csproj|solutionrelative:atividadesloop\\ex3while.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,24 +46,110 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Form1.cs",
-              "DocumentMoniker": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Form1.cs",
-              "RelativeDocumentMoniker": "AtividadesLoop\\Form1.cs",
-              "ToolTip": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Form1.cs",
-              "RelativeToolTip": "AtividadesLoop\\Form1.cs",
-              "ViewState": "AgIAACsAAAAAAAAAAAAUwD0AAAAkAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "Ex1While.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex1While.cs",
+              "RelativeDocumentMoniker": "AtividadesLoop\\Ex1While.cs",
+              "ToolTip": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex1While.cs [Design]",
+              "RelativeToolTip": "AtividadesLoop\\Ex1While.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T18:38:46.815Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T19:20:15.202Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Ex1DoWhile.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex1DoWhile.cs",
+              "RelativeDocumentMoniker": "AtividadesLoop\\Ex1DoWhile.cs",
+              "ToolTip": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex1DoWhile.cs [Design]",
+              "RelativeToolTip": "AtividadesLoop\\Ex1DoWhile.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:20:50.478Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Ex1for.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex1for.cs",
+              "RelativeDocumentMoniker": "AtividadesLoop\\Ex1for.cs",
+              "ToolTip": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex1for.cs [Design]",
+              "RelativeToolTip": "AtividadesLoop\\Ex1for.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:20:21.977Z",
+              "EditorCaption": " [Design]"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Ex2For.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex2For.cs",
+              "RelativeDocumentMoniker": "AtividadesLoop\\Ex2For.cs",
+              "ToolTip": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex2For.cs [Design]",
+              "RelativeToolTip": "AtividadesLoop\\Ex2For.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:20:19.526Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ex2While.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex2While.cs",
+              "RelativeDocumentMoniker": "AtividadesLoop\\Ex2While.cs",
+              "ToolTip": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex2While.cs [Design]",
+              "RelativeToolTip": "AtividadesLoop\\Ex2While.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T20:17:32.839Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ex1While.cs",
+              "DocumentMoniker": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex1While.cs",
+              "RelativeDocumentMoniker": "AtividadesLoop\\Ex1While.cs",
+              "ToolTip": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex1While.cs",
+              "RelativeToolTip": "AtividadesLoop\\Ex1While.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T19:31:29.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ex3While.cs",
+              "DocumentMoniker": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex3While.cs",
+              "RelativeDocumentMoniker": "AtividadesLoop\\Ex3While.cs",
+              "ToolTip": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex3While.cs",
+              "RelativeToolTip": "AtividadesLoop\\Ex3While.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T18:47:25.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Ex3While.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex3While.cs",
+              "RelativeDocumentMoniker": "AtividadesLoop\\Ex3While.cs",
+              "ToolTip": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Ex3While.cs [Design]",
+              "RelativeToolTip": "AtividadesLoop\\Ex3While.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T18:45:10.73Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Yann\\source\\repos\\AtividadesLoop\\AtividadesLoop\\Form1.cs",
               "RelativeDocumentMoniker": "AtividadesLoop\\Form1.cs",
